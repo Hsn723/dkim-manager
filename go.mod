@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/go-logr/logr v1.4.4
 	github.com/golang-jwt/jwt/v4 v4.5.2
-	github.com/onsi/ginkgo/v2 v2.40.3
+	github.com/onsi/ginkgo/v2 v2.40.4
 	github.com/onsi/gomega v1.47.5
 	github.com/spf13/pflag v1.1.0
 	github.com/stretchr/testify v1.12.1
